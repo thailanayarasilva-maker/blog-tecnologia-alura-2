@@ -1,0 +1,16 @@
+BLOG DE TECNOLOGIA — PROJETO EDUCACIONAL
+
+Arquivos:
+- index.html: estrutura e conteúdo da página.
+- css/style.css: cores, layout e adaptação para celular.
+- js/script.js: botão para alternar entre modo claro e escuro.
+
+Como visualizar:
+1. Extraia o arquivo ZIP.
+2. Abra a pasta blog_tecnologia_alura.
+3. Dê dois cliques em index.html para abrir no navegador.
+
+Observação:
+Este é um modelo inicial autoral para estudo. A estudante deve revisar o conteúdo,
+personalizar o projeto e conferir as instruções e critérios da atividade na Alura
+antes de enviar. Os links do menu são âncoras de navegação da própria página.
